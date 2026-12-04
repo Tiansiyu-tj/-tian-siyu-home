@@ -19,6 +19,7 @@
           introContact: "If you share my interests, feel free to contact me.",
           bio: "Political status: CPC probationary member | Location: Shanghai | GPA: 4.92/5.0 (Rank 1/112)",
           phone: "Phone: 132-7578-6780",
+          linkNotes: "Notes",
           linkEmail: "Email",
           linkGithub: "GitHub",
           educationHeader: "Education",
@@ -68,6 +69,7 @@
           introContact: "如果你和我有相同的兴趣，欢迎联系我。",
           bio: "政治面貌：中共预备党员 ｜ 所在地：上海 ｜ GPA：4.92/5.0（专业前1/112）",
           phone: "电话：132-7578-6780",
+          linkNotes: "笔记",
           linkEmail: "邮箱",
           linkGithub: "GitHub",
           educationHeader: "教育背景",
@@ -123,7 +125,7 @@
       }
 
       document.addEventListener("DOMContentLoaded", function () {
-        document.querySelectorAll("a[href]").forEach((link) => {
+        document.querySelectorAll('a[href^="http"]').forEach((link) => {
           link.setAttribute("target", "_blank");
           link.setAttribute("rel", "noopener noreferrer");
         });
@@ -161,6 +163,7 @@
                   <p class="intro-bio" data-i18n="introContact"></p>
                   <p class="intro-bio" data-i18n="bio"></p>
                   <p class="intro-links">
+                    <a href="./blog/"><span data-i18n="linkNotes">Notes</span></a> &nbsp;/&nbsp;
                     <a href="mailto:2350752@tongji.edu.cn"><span data-i18n="linkEmail">Email</span></a> &nbsp;/&nbsp;
                     <a href="https://github.com/Tiansiyu-tj"><span data-i18n="linkGithub">GitHub</span></a>
                   </p>

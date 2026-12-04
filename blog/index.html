@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="title">田思宇 · 十二月手记</title>
+    <meta
+      name="description"
+      data-i18n="desc"
+      content="2026年12月：GWM-VLA 的主实验和消融，一周六练。早上晨跑，上午看实验，下午对结果，晚上健身。"
+    />
+    <meta name="author" content="Siyu Tian" />
+    <link rel="stylesheet" href="./blog.css" />
+  </head>
+  <body>
+    <a class="skip" href="#note" data-i18n="skip">跳到正文</a>
+    <header class="wrap masthead">
+      <a class="brand" href="../index.html">
+        田思宇
+        <small data-i18n="brandSub">手记</small>
+      </a>
+      <div class="tools">
+        <a href="../index.html" data-i18n="home">主页</a>
+        <button id="lang-toggle" type="button">EN</button>
+      </div>
+    </header>
+
+    <main class="wrap issue" id="note">
+      <aside class="rail">
+        <p class="month-mark">12</p>
+        <p class="month-year" data-i18n="monthYear">2026 · 上海</p>
+        <nav id="section-nav" aria-label="目录">
+          <a href="#project" data-i18n="navProject">项目</a>
+          <a href="#month" data-i18n="navMonth">本月</a>
+          <a href="#day" data-i18n="navDay">一天</a>
+        </nav>
+      </aside>
+
+      <article>
+        <p class="kicker" data-i18n="kicker">2026年12月 · 实验手记</p>
+        <h1 data-i18n="headline">主实验收口，训练不停。</h1>
+        <p class="lede" data-i18n="lede">
+          这个月只放两件事。科研上，把 ICML 需要的主实验和关键消融做完。身体上，一周六练：早上晨跑，晚上健身。
+        </p>
+
+        <div class="section-head" id="project">
+          <span>01</span>
+          <h2 data-i18n="projectTitle">正在做的项目</h2>
+        </div>
+        <div class="prose">
+          <p data-i18n="projectA">
+            手头的项目是 GWM-VLA，一个几何感知的潜世界模型，用在视觉-语言-动作上。多视角图像按时间步收成几何 token，手腕相机作为要预测的目标视角，潜动作 token 同时交给世界模型和动作头。语言指令和当前观测走 Qwen3-VL。要稳住的是视角和外观一变、动作就飘的情况。预印本在
+            <a href="https://arxiv.org/abs/2608.07619">arXiv:2608.07619</a>。
+          </p>
+          <p data-i18n="projectB">
+            十二月不改方向。主实验跑完，关键消融补上，仿真和真机的对比视频收齐。对照基线是 OpenVLA、Octo、π0 和 ACT。这个月先保证跑通、出结果、以后自己还能复现。没看懂的代码记进实验日志，不在投稿前拿它当理由停下来。
+          </p>
+        </div>
+        <figure>
+          <img
+            id="arch"
+            src="../image.png"
+            alt="GWM-VLA 结构：多视角几何进入潜世界模型，语言和当前观测进入 Qwen3-VL，动作头根据潜动作和噪声输出动作。"
+          />
+          <figcaption data-i18n="caption">
+            GWM-VLA。上面是多视角几何和潜世界模型，下面是语言与当前观测，右边的动作头吃潜动作和噪声。
+          </figcaption>
+        </figure>
+
+        <div class="section-head" id="month">
+          <span>02</span>
+          <h2 data-i18n="monthTitle">这个月要完成</h2>
+        </div>
+        <div class="goals">
+          <article>
+            <h3 data-i18n="expTitle">主实验</h3>
+            <ol>
+              <li data-i18n="exp1">锁定 OpenVLA、Octo、π0、ACT 的设置和结果，论文里的数字要能对回实验。</li>
+              <li data-i18n="exp2">做完全部主实验，补上关键消融。</li>
+              <li data-i18n="exp3">整理仿真和真机的对比视频。</li>
+              <li data-i18n="exp4">每天留一笔日志：改了什么，曲线怎么走，明天上午先看哪一条。</li>
+            </ol>
+          </article>
+          <article>
+            <h3 data-i18n="fitTitle">健身锻炼</h3>
+            <ol>
+              <li data-i18n="fit1">一周六练，每次大约两小时。周一到周六早上晨跑，晚上做力量或有氧。周日停练。</li>
+              <li data-i18n="fit2">睡眠不少于 7.5 小时。碳水和蛋白质要撑得住上午看实验、晚上训练。</li>
+              <li data-i18n="fit3">连续两天看实验时注意力集中不起来，就多休一天。</li>
+            </ol>
+          </article>
+        </div>
+
+        <div class="section-head" id="day">
+          <span>03</span>
+          <h2 data-i18n="dayTitle">一天的安排</h2>
+        </div>
+        <ol class="day">
+          <li>
+            <p class="when" data-i18n="when1">早上</p>
+            <div>
+              <h3 data-i18n="do1">晨跑</h3>
+              <p data-i18n="detail1">先跑完，再开始看屏幕。跑完吃早餐。</p>
+            </div>
+          </li>
+          <li>
+            <p class="when" data-i18n="when2">上午</p>
+            <div>
+              <h3 data-i18n="do2">看实验</h3>
+              <p data-i18n="detail2">看过夜的任务、训练曲线和失败样本。这个时段只看实验。</p>
+            </div>
+          </li>
+          <li>
+            <p class="when" data-i18n="when3">下午</p>
+            <div>
+              <h3 data-i18n="do3">交流，看实验结果</h3>
+              <p data-i18n="detail3">把数字和 rollout 拿出来对。决定还缺哪些消融，以及明天上午先看什么。</p>
+            </div>
+          </li>
+          <li>
+            <p class="when" data-i18n="when4">晚上</p>
+            <div>
+              <h3 data-i18n="do4">健身</h3>
+              <p data-i18n="detail4">力量或有氧。练完吃饭、洗澡，写下明天要看的实验，然后睡。</p>
+            </div>
+          </li>
+        </ol>
+        <p class="sunday" data-i18n="sunday">
+          周日停练。上午用两个小时把这一周的实验过一遍，剩下的时间放开，不把休息日填满。
+        </p>
+      </article>
+    </main>
+
+    <footer class="wrap colophon">
+      <p data-i18n="footer">田思宇 · 同济大学 · 上海</p>
+      <nav id="contact-nav" aria-label="联系">
+        <a href="mailto:2350752@tongji.edu.cn" data-i18n="email">邮箱</a>
+        <a href="https://github.com/Tiansiyu-tj">GitHub</a>
+      </nav>
+    </footer>
+
+    <script>
+      const EN = {
+        title: "Siyu Tian · December note",
+        desc: "December 2026: finish the GWM-VLA main experiments and ablations, and train six days a week. Run in the morning, read experiments before noon, discuss results in the afternoon, train at night.",
+        skip: "Skip to note",
+        brandSub: "Notes",
+        home: "Home",
+        navProject: "Project",
+        navMonth: "This month",
+        navDay: "A day",
+        kicker: "December 2026 · Lab note",
+        monthYear: "2026 · Shanghai",
+        headline: "Close the experiments. Keep training.",
+        lede: "Two things fit in this month. Finish the main experiments and the ablations the ICML submission needs. Train six days a week: a run in the morning, lifting or conditioning at night.",
+        projectTitle: "What I'm working on",
+        projectA:
+          'The project on the desk is GWM-VLA, a geometry-aware latent world model for vision-language-action learning. Multi-view frames are aggregated into geometric tokens, the wrist camera is the target view, and latent action tokens are shared by the world model and the action head. Language and the current observation go through Qwen3-VL. The failure mode it is aimed at: the action drifts when the viewpoint or the appearance changes. Preprint: <a href="https://arxiv.org/abs/2608.07619">arXiv:2608.07619</a>.',
+        projectB:
+          "December does not reopen the question. Finish the main experiments, fill the ablations that matter, and cut the sim-versus-real videos. The baselines are OpenVLA, Octo, π0, and ACT. The bar this month is: it runs, it produces a result, and I can reproduce it later. Code I do not yet understand goes into the lab note. It is not a reason to stop before the deadline.",
+        caption:
+          "GWM-VLA. Multi-view geometry and the latent world model on top, language and the current observation below, and an action head on the right that takes latent actions and noise.",
+        monthTitle: "What has to be done",
+        expTitle: "Main experiments",
+        exp1: "Lock the setup and the numbers for OpenVLA, Octo, π0, and ACT, so every figure in the paper points back to a run.",
+        exp2: "Finish the main experiments and the ablations that change the claim.",
+        exp3: "Edit the simulation and real-robot comparison videos.",
+        exp4: "Write one log line a day: what changed, where the curves went, and which run to open first tomorrow morning.",
+        fitTitle: "Training",
+        fit1: "Six days a week, about two hours a session. Monday to Saturday: run in the morning, lift or do conditioning at night. Sunday off.",
+        fit2: "Sleep at least 7.5 hours. Carbs and protein have to cover a morning of experiments and an evening session.",
+        fit3: "If focus is gone for two days in a row, take an extra rest day.",
+        dayTitle: "How a day goes",
+        when1: "Morning",
+        do1: "Run",
+        detail1: "Run before looking at a screen. Then breakfast.",
+        when2: "Late morning",
+        do2: "Read the experiments",
+        detail2: "Overnight jobs, training curves, and the failed samples. Nothing else goes in this block.",
+        when3: "Afternoon",
+        do3: "Discuss the results",
+        detail3: "Put the numbers and the rollouts on the table. Decide which ablations are still missing, and what to open first tomorrow.",
+        when4: "Evening",
+        do4: "Train",
+        detail4: "Lifting or conditioning. Eat, shower, write down tomorrow's first experiment, then sleep.",
+        sunday:
+          "Sunday is a rest day. Two hours in the morning to look back over the week's runs, and the rest of the day stays empty.",
+        footer: "Siyu Tian · Tongji University · Shanghai",
+        email: "Email"
+      };
+
+      const originals = new Map();
+
+      function field(el, value) {
+        if (el.tagName === "META") {
+          el.setAttribute("content", value);
+        } else if (el.tagName === "TITLE") {
+          el.textContent = value;
+        } else {
+          el.innerHTML = value;
+        }
+      }
+
+      function applyLang(lang) {
+        const toEn = lang === "en";
+        document.documentElement.lang = toEn ? "en" : "zh-CN";
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          const value = toEn ? EN[key] : originals.get(key);
+          if (value !== undefined) field(el, value);
+        });
+        const btn = document.getElementById("lang-toggle");
+        btn.textContent = toEn ? "中文" : "EN";
+        btn.setAttribute("aria-label", toEn ? "切换到中文" : "Switch to English");
+        document.querySelectorAll('a[href^="http"]').forEach((link) => {
+          link.setAttribute("target", "_blank");
+          link.setAttribute("rel", "noopener noreferrer");
+        });
+        const sections = document.getElementById("section-nav");
+        if (sections) sections.setAttribute("aria-label", toEn ? "Contents" : "目录");
+        const contact = document.getElementById("contact-nav");
+        if (contact) contact.setAttribute("aria-label", toEn ? "Contact" : "联系");
+        const arch = document.getElementById("arch");
+        if (arch) {
+          arch.alt = toEn
+            ? "GWM-VLA architecture: multi-view geometry feeds a latent world model, language and the current observation feed Qwen3-VL, and the action head maps latent actions plus noise to an action."
+            : "GWM-VLA 结构：多视角几何进入潜世界模型，语言和当前观测进入 Qwen3-VL，动作头根据潜动作和噪声输出动作。";
+        }
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          originals.set(key, el.tagName === "META" ? el.getAttribute("content") : el.innerHTML);
+        });
+
+        document.querySelectorAll('a[href^="http"]').forEach((link) => {
+          link.setAttribute("target", "_blank");
+          link.setAttribute("rel", "noopener noreferrer");
+        });
+
+        const saved = localStorage.getItem("blog-lang");
+        let current = saved === "en" ? "en" : "zh";
+        applyLang(current);
+
+        document.getElementById("lang-toggle").addEventListener("click", function () {
+          current = current === "en" ? "zh" : "en";
+          localStorage.setItem("blog-lang", current);
+          localStorage.setItem("lang", current);
+          applyLang(current);
+        });
+      });
+    </script>
+  </body>
+</html>
