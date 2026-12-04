@@ -7,7 +7,7 @@
     <meta
       name="description"
       data-i18n="desc"
-      content="2026年12月：GWM-VLA 的主实验和消融，一周六练。早上晨跑，上午看实验，下午对结果，晚上健身。"
+      content="2026年12月：Atomic VLA 的主实验和消融，一周六练。早上晨跑，上午看实验，下午对结果，晚上健身。"
     />
     <meta name="author" content="Siyu Tian" />
     <link rel="stylesheet" href="./blog.css" />
@@ -40,7 +40,7 @@
         <p class="kicker" data-i18n="kicker">2026年12月 · 实验手记</p>
         <h1 data-i18n="headline">主实验收口，训练不停。</h1>
         <p class="lede" data-i18n="lede">
-          这个月只放两件事。科研上，把 ICML 需要的主实验和关键消融做完。身体上，一周六练：早上晨跑，晚上健身。
+          这个月只放两件事。科研上，把 Atomic VLA 的主实验和关键消融做完。身体上，一周六练：早上晨跑，晚上健身。
         </p>
 
         <div class="section-head" id="project">
@@ -49,23 +49,13 @@
         </div>
         <div class="prose">
           <p data-i18n="projectA">
-            手头的项目是 GWM-VLA，一个几何感知的潜世界模型，用在视觉-语言-动作上。多视角图像按时间步收成几何 token，手腕相机作为要预测的目标视角，潜动作 token 同时交给世界模型和动作头。语言指令和当前观测走 Qwen3-VL。要稳住的是视角和外观一变、动作就飘的情况。预印本在
+            现在在做的是 Atomic VLA。GWM-VLA 已经做完，稿子在 ICLR 审稿，预印本在
             <a href="https://arxiv.org/abs/2608.07619">arXiv:2608.07619</a>。
           </p>
           <p data-i18n="projectB">
-            十二月不改方向。主实验跑完，关键消融补上，仿真和真机的对比视频收齐。对照基线是 OpenVLA、Octo、π0 和 ACT。这个月先保证跑通、出结果、以后自己还能复现。没看懂的代码记进实验日志，不在投稿前拿它当理由停下来。
+            Atomic VLA 把操作拆成可以重新组合的原子技能，比如抓取、放置、推动和按压，看一条没有按这个组合见过的指令能不能做对。动作、物体和技能分成不同的查询。这个月的主实验拿它和 π0.5、CRAFT 对照，并把角色划分和 grounding 这几条消融补完。
           </p>
         </div>
-        <figure>
-          <img
-            id="arch"
-            src="../image.png"
-            alt="GWM-VLA 结构：多视角几何进入潜世界模型，语言和当前观测进入 Qwen3-VL，动作头根据潜动作和噪声输出动作。"
-          />
-          <figcaption data-i18n="caption">
-            GWM-VLA。上面是多视角几何和潜世界模型，下面是语言与当前观测，右边的动作头吃潜动作和噪声。
-          </figcaption>
-        </figure>
 
         <div class="section-head" id="month">
           <span>02</span>
@@ -75,9 +65,9 @@
           <article>
             <h3 data-i18n="expTitle">主实验</h3>
             <ol>
-              <li data-i18n="exp1">锁定 OpenVLA、Octo、π0、ACT 的设置和结果，论文里的数字要能对回实验。</li>
-              <li data-i18n="exp2">做完全部主实验，补上关键消融。</li>
-              <li data-i18n="exp3">整理仿真和真机的对比视频。</li>
+              <li data-i18n="exp1">锁定 π0.5 和 CRAFT 的设置和结果，论文里的数字要能对回实验。</li>
+              <li data-i18n="exp2">做完 Atomic VLA 的主实验，补上角色划分和 grounding 这几条关键消融。</li>
+              <li data-i18n="exp3">把主实验的 rollout 和失败样本整理出来。</li>
               <li data-i18n="exp4">每天留一笔日志：改了什么，曲线怎么走，明天上午先看哪一条。</li>
             </ol>
           </article>
@@ -142,7 +132,7 @@
     <script>
       const EN = {
         title: "Siyu Tian · December note",
-        desc: "December 2026: finish the GWM-VLA main experiments and ablations, and train six days a week. Run in the morning, read experiments before noon, discuss results in the afternoon, train at night.",
+        desc: "December 2026: finish the Atomic VLA main experiments and ablations, and train six days a week. Run in the morning, read experiments before noon, discuss results in the afternoon, train at night.",
         skip: "Skip to note",
         brandSub: "Notes",
         home: "Home",
@@ -152,19 +142,17 @@
         kicker: "December 2026 · Lab note",
         monthYear: "2026 · Shanghai",
         headline: "Close the experiments. Keep training.",
-        lede: "Two things fit in this month. Finish the main experiments and the ablations the ICML submission needs. Train six days a week: a run in the morning, lifting or conditioning at night.",
+        lede: "Two things fit in this month. Finish the Atomic VLA main experiments and the ablations that matter. Train six days a week: a run in the morning, lifting or conditioning at night.",
         projectTitle: "What I'm working on",
         projectA:
-          'The project on the desk is GWM-VLA, a geometry-aware latent world model for vision-language-action learning. Multi-view frames are aggregated into geometric tokens, the wrist camera is the target view, and latent action tokens are shared by the world model and the action head. Language and the current observation go through Qwen3-VL. The failure mode it is aimed at: the action drifts when the viewpoint or the appearance changes. Preprint: <a href="https://arxiv.org/abs/2608.07619">arXiv:2608.07619</a>.',
+          'The project on the desk is Atomic VLA. GWM-VLA is finished and under review at ICLR. Preprint: <a href="https://arxiv.org/abs/2608.07619">arXiv:2608.07619</a>.',
         projectB:
-          "December does not reopen the question. Finish the main experiments, fill the ablations that matter, and cut the sim-versus-real videos. The baselines are OpenVLA, Octo, π0, and ACT. The bar this month is: it runs, it produces a result, and I can reproduce it later. Code I do not yet understand goes into the lab note. It is not a reason to stop before the deadline.",
-        caption:
-          "GWM-VLA. Multi-view geometry and the latent world model on top, language and the current observation below, and an action head on the right that takes latent actions and noise.",
+          "Atomic VLA breaks a manipulation into skills that can be recombined, such as pick, place, push, and press, and tests whether a policy can follow a combination it has not seen written that way. Action, object, and skill are separate queries. This month the main experiments compare it with π0.5 and CRAFT, and the ablations on the role split and grounding still need to be closed.",
         monthTitle: "What has to be done",
         expTitle: "Main experiments",
-        exp1: "Lock the setup and the numbers for OpenVLA, Octo, π0, and ACT, so every figure in the paper points back to a run.",
-        exp2: "Finish the main experiments and the ablations that change the claim.",
-        exp3: "Edit the simulation and real-robot comparison videos.",
+        exp1: "Lock the setup and the numbers for π0.5 and CRAFT, so every figure in the paper points back to a run.",
+        exp2: "Finish the Atomic VLA main experiments and the ablations on the role split and grounding.",
+        exp3: "Pull out the rollouts and the failed samples from the main experiments.",
         exp4: "Write one log line a day: what changed, where the curves went, and which run to open first tomorrow morning.",
         fitTitle: "Training",
         fit1: "Six days a week, about two hours a session. Monday to Saturday: run in the morning, lift or do conditioning at night. Sunday off.",
@@ -220,12 +208,6 @@
         if (sections) sections.setAttribute("aria-label", toEn ? "Contents" : "目录");
         const contact = document.getElementById("contact-nav");
         if (contact) contact.setAttribute("aria-label", toEn ? "Contact" : "联系");
-        const arch = document.getElementById("arch");
-        if (arch) {
-          arch.alt = toEn
-            ? "GWM-VLA architecture: multi-view geometry feeds a latent world model, language and the current observation feed Qwen3-VL, and the action head maps latent actions plus noise to an action."
-            : "GWM-VLA 结构：多视角几何进入潜世界模型，语言和当前观测进入 Qwen3-VL，动作头根据潜动作和噪声输出动作。";
-        }
       }
 
       document.addEventListener("DOMContentLoaded", function () {
