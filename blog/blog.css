@@ -1,0 +1,494 @@
+:root {
+  --ink: #17211b;
+  --muted: #5d675f;
+  --line: #d9e0da;
+  --rule: #17211b;
+  --green: #1f6b45;
+  --green-deep: #174e33;
+  --wash: #f3f7f4;
+  --paper: #fbfbfa;
+  --measure: 40rem;
+}
+
+@font-face {
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 400;
+  src: local("Lato Regular"), local("Lato-Regular"), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjxAwXiWtFCfQ7A.woff2) format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 700;
+  src: local("Lato Bold"), local("Lato-Bold"), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2) format("woff2");
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Lato", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+a {
+  color: var(--green-deep);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--green);
+}
+
+:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #1f6b45;
+  color: #fff;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  background: var(--ink);
+  color: #fff;
+  padding: 0.4rem 0.7rem;
+  z-index: 3;
+}
+
+.skip:focus {
+  top: 0.6rem;
+}
+
+.wrap {
+  width: min(1080px, calc(100% - 2.5rem));
+  margin: 0 auto;
+}
+
+.masthead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.35rem 0 0.85rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.brand {
+  color: inherit;
+  text-decoration: none;
+  font-family: "Palatino Linotype", Palatino, "Songti SC", "Noto Serif SC", "WenQuanYi Micro Hei", Georgia, serif;
+  font-size: 1.45rem;
+  letter-spacing: -0.03em;
+}
+
+.brand small {
+  display: block;
+  margin-top: 0.15rem;
+  font-family: "Lato", "PingFang SC", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  font-size: 0.95rem;
+}
+
+.tools a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.tools a:hover {
+  color: var(--green);
+}
+
+#lang-toggle {
+  font: inherit;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  padding: 0.28rem 0.7rem;
+  border: 1px solid #c5d0c8;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+#lang-toggle:hover {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.issue {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 3.25rem;
+  padding: 2.75rem 0 4.5rem;
+}
+
+.rail {
+  position: sticky;
+  top: 1.5rem;
+  align-self: start;
+}
+
+.month-mark {
+  margin: 0;
+  font-family: "Palatino Linotype", Palatino, "Songti SC", "WenQuanYi Micro Hei", Georgia, serif;
+  font-size: 5.4rem;
+  line-height: 0.8;
+  letter-spacing: -0.05em;
+  color: var(--green);
+}
+
+.month-year {
+  margin: 0.45rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  letter-spacing: 0.08em;
+}
+
+.rail nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-top: 1.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.rail nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.rail nav a:hover {
+  color: var(--green);
+}
+
+.kicker {
+  margin: 0 0 0.7rem;
+  color: var(--green);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  max-width: 12em;
+  font-family: "Palatino Linotype", Palatino, "Songti SC", "Noto Serif SC", "WenQuanYi Micro Hei", Georgia, serif;
+  font-size: clamp(2.35rem, 5vw, 3.55rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+
+.lede {
+  max-width: var(--measure);
+  margin: 1.25rem 0 0;
+  font-size: 1.12rem;
+  line-height: 1.6;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.85rem;
+  margin: 3rem 0 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--rule);
+}
+
+.section-head span {
+  color: var(--green);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+}
+
+h2 {
+  margin: 0;
+  font-family: "Palatino Linotype", Palatino, "Songti SC", "Noto Serif SC", "WenQuanYi Micro Hei", Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+.prose {
+  max-width: var(--measure);
+}
+
+.prose p {
+  margin: 0 0 1rem;
+}
+
+figure {
+  margin: 1.4rem 0 0.4rem;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+
+figcaption {
+  margin-top: 0.55rem;
+  max-width: var(--measure);
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.goals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  max-width: 52rem;
+}
+
+.goals article + article {
+  border-left: 1px solid var(--line);
+  padding-left: 1.75rem;
+}
+
+.goals article:first-child {
+  padding-right: 1.75rem;
+}
+
+.goals h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.goals ol,
+.note {
+  margin: 0;
+}
+
+.goals ol {
+  list-style: none;
+  padding: 0;
+  counter-reset: goal;
+}
+
+.goals li {
+  counter-increment: goal;
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  gap: 0.35rem;
+  margin: 0.85rem 0 0;
+}
+
+.goals li::before {
+  content: counter(goal, decimal-leading-zero);
+  color: var(--green);
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+
+.day {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 46rem;
+  border-top: 1px solid var(--line);
+}
+
+.day li {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: 1.25rem;
+  margin: 0 -0.85rem;
+  padding: 1.15rem 0.85rem 1.2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.day li:hover {
+  background: var(--wash);
+}
+
+.when {
+  margin: 0.15rem 0 0;
+  font-family: "Palatino Linotype", Palatino, "Songti SC", "WenQuanYi Micro Hei", Georgia, serif;
+  font-size: 1.35rem;
+  line-height: 1.2;
+  color: var(--green);
+}
+
+.day h3 {
+  margin: 0;
+  font-size: 1.12rem;
+}
+
+.day p {
+  margin: 0.3rem 0 0;
+  max-width: 38rem;
+}
+
+.sunday {
+  max-width: var(--measure);
+  margin: 1.15rem 0 0;
+  color: var(--muted);
+}
+
+.colophon {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem 0 2.4rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.colophon a {
+  color: inherit;
+}
+
+.colophon nav {
+  display: flex;
+  gap: 1rem;
+}
+
+@media (max-width: 800px) {
+  body {
+    font-size: 17px;
+  }
+
+  .wrap {
+    width: min(1080px, calc(100% - 1.5rem));
+  }
+
+  .issue {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-top: 1.6rem;
+  }
+
+  .rail {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 0.9rem;
+    row-gap: 0.35rem;
+    padding-bottom: 0.85rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .month-mark {
+    font-size: 3.1rem;
+    line-height: 1;
+  }
+
+  .month-year {
+    margin: 0;
+  }
+
+  .rail nav {
+    flex-basis: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.15rem;
+    margin: 0.35rem 0 0;
+    padding: 0.7rem 0 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .goals,
+  .day li {
+    grid-template-columns: 1fr;
+  }
+
+  .goals article:first-child,
+  .goals article + article {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  .goals article + article {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+  }
+
+  .day li {
+    gap: 0.25rem;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .colophon {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 420px) {
+  h1 {
+    font-size: 2.05rem;
+  }
+
+  .masthead {
+    align-items: start;
+  }
+
+  .tools {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.45rem;
+  }
+}
+
+@media print {
+  .tools,
+  .rail nav,
+  .skip {
+    display: none;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  .issue {
+    display: block;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
