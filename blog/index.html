@@ -1,237 +1,67 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title data-i18n="title">田思宇 · 十二月手记</title>
+    <title>Siyu Tian</title>
     <meta
       name="description"
-      data-i18n="desc"
-      content="2026年12月：Atomic VLA 的主实验和消融，一周六练。早上晨跑，上午看实验，下午对结果，晚上健身。"
+      content="Siyu Tian is an undergrad at Tongji working on Atomic VLA. GWM-VLA is under review at ICLR."
     />
     <meta name="author" content="Siyu Tian" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./blog.css" />
   </head>
   <body>
-    <a class="skip" href="#note" data-i18n="skip">跳到正文</a>
-    <header class="wrap masthead">
-      <a class="brand" href="../index.html">
-        田思宇
-        <small data-i18n="brandSub">手记</small>
-      </a>
-      <div class="tools">
-        <a href="../index.html" data-i18n="home">主页</a>
-        <button id="lang-toggle" type="button">EN</button>
-      </div>
-    </header>
-
-    <main class="wrap issue" id="note">
-      <aside class="rail">
-        <p class="month-mark">12</p>
-        <p class="month-year" data-i18n="monthYear">2026 · 上海</p>
-        <nav id="section-nav" aria-label="目录">
-          <a href="#project" data-i18n="navProject">项目</a>
-          <a href="#month" data-i18n="navMonth">本月</a>
-          <a href="#day" data-i18n="navDay">一天</a>
-        </nav>
-      </aside>
-
-      <article>
-        <p class="kicker" data-i18n="kicker">2026年12月 · 实验手记</p>
-        <h1 data-i18n="headline">主实验收口，训练不停。</h1>
-        <p class="lede" data-i18n="lede">
-          这个月只放两件事。科研上，把 Atomic VLA 的主实验和关键消融做完。身体上，一周六练：早上晨跑，晚上健身。
-        </p>
-
-        <div class="section-head" id="project">
-          <span>01</span>
-          <h2 data-i18n="projectTitle">正在做的项目</h2>
-        </div>
-        <div class="prose">
-          <p data-i18n="projectA">
-            现在在做的是 Atomic VLA。GWM-VLA 已经做完，稿子在 ICLR 审稿，预印本在
-            <a href="https://arxiv.org/abs/2608.07619">arXiv:2608.07619</a>。
-          </p>
-          <p data-i18n="projectB">
-            Atomic VLA 把操作拆成可以重新组合的原子技能，比如抓取、放置、推动和按压，看一条没有按这个组合见过的指令能不能做对。动作、物体和技能分成不同的查询。这个月的主实验拿它和 π0.5、CRAFT 对照，并把角色划分和 grounding 这几条消融补完。
-          </p>
-        </div>
-
-        <div class="section-head" id="month">
-          <span>02</span>
-          <h2 data-i18n="monthTitle">这个月要完成</h2>
-        </div>
-        <div class="goals">
-          <article>
-            <h3 data-i18n="expTitle">主实验</h3>
-            <ol>
-              <li data-i18n="exp1">锁定 π0.5 和 CRAFT 的设置和结果，论文里的数字要能对回实验。</li>
-              <li data-i18n="exp2">做完 Atomic VLA 的主实验，补上角色划分和 grounding 这几条关键消融。</li>
-              <li data-i18n="exp3">把主实验的 rollout 和失败样本整理出来。</li>
-              <li data-i18n="exp4">每天留一笔日志：改了什么，曲线怎么走，明天上午先看哪一条。</li>
-            </ol>
-          </article>
-          <article>
-            <h3 data-i18n="fitTitle">健身锻炼</h3>
-            <ol>
-              <li data-i18n="fit1">一周六练，每次大约两小时。周一到周六早上晨跑，晚上做力量或有氧。周日停练。</li>
-              <li data-i18n="fit2">睡眠不少于 7.5 小时。碳水和蛋白质要撑得住上午看实验、晚上训练。</li>
-              <li data-i18n="fit3">连续两天看实验时注意力集中不起来，就多休一天。</li>
-            </ol>
-          </article>
-        </div>
-
-        <div class="section-head" id="day">
-          <span>03</span>
-          <h2 data-i18n="dayTitle">一天的安排</h2>
-        </div>
-        <ol class="day">
-          <li>
-            <p class="when" data-i18n="when1">早上</p>
-            <div>
-              <h3 data-i18n="do1">晨跑</h3>
-              <p data-i18n="detail1">先跑完，再开始看屏幕。跑完吃早餐。</p>
-            </div>
-          </li>
-          <li>
-            <p class="when" data-i18n="when2">上午</p>
-            <div>
-              <h3 data-i18n="do2">看实验</h3>
-              <p data-i18n="detail2">看过夜的任务、训练曲线和失败样本。这个时段只看实验。</p>
-            </div>
-          </li>
-          <li>
-            <p class="when" data-i18n="when3">下午</p>
-            <div>
-              <h3 data-i18n="do3">交流，看实验结果</h3>
-              <p data-i18n="detail3">把数字和 rollout 拿出来对。决定还缺哪些消融，以及明天上午先看什么。</p>
-            </div>
-          </li>
-          <li>
-            <p class="when" data-i18n="when4">晚上</p>
-            <div>
-              <h3 data-i18n="do4">健身</h3>
-              <p data-i18n="detail4">力量或有氧。练完吃饭、洗澡，写下明天要看的实验，然后睡。</p>
-            </div>
-          </li>
-        </ol>
-        <p class="sunday" data-i18n="sunday">
-          周日停练。上午用两个小时把这一周的实验过一遍，剩下的时间放开，不把休息日填满。
-        </p>
-      </article>
-    </main>
-
-    <footer class="wrap colophon">
-      <p data-i18n="footer">田思宇 · 同济大学 · 上海</p>
-      <nav id="contact-nav" aria-label="联系">
-        <a href="mailto:2350752@tongji.edu.cn" data-i18n="email">邮箱</a>
-        <a href="https://github.com/Tiansiyu-tj">GitHub</a>
+    <header class="nav">
+      <a class="name" href="../index.html">Siyu Tian</a>
+      <nav aria-label="Site">
+        <a href="../index.html">Home</a>
+        <a href="https://github.com/Tiansiyu-tj" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:2350752@tongji.edu.cn">Email</a>
       </nav>
-    </footer>
+    </header>
+    <div class="rule"></div>
 
-    <script>
-      const EN = {
-        title: "Siyu Tian · December note",
-        desc: "December 2026: finish the Atomic VLA main experiments and ablations, and train six days a week. Run in the morning, read experiments before noon, discuss results in the afternoon, train at night.",
-        skip: "Skip to note",
-        brandSub: "Notes",
-        home: "Home",
-        navProject: "Project",
-        navMonth: "This month",
-        navDay: "A day",
-        kicker: "December 2026 · Lab note",
-        monthYear: "2026 · Shanghai",
-        headline: "Close the experiments. Keep training.",
-        lede: "Two things fit in this month. Finish the Atomic VLA main experiments and the ablations that matter. Train six days a week: a run in the morning, lifting or conditioning at night.",
-        projectTitle: "What I'm working on",
-        projectA:
-          'The project on the desk is Atomic VLA. GWM-VLA is finished and under review at ICLR. Preprint: <a href="https://arxiv.org/abs/2608.07619">arXiv:2608.07619</a>.',
-        projectB:
-          "Atomic VLA breaks a manipulation into skills that can be recombined, such as pick, place, push, and press, and tests whether a policy can follow a combination it has not seen written that way. Action, object, and skill are separate queries. This month the main experiments compare it with π0.5 and CRAFT, and the ablations on the role split and grounding still need to be closed.",
-        monthTitle: "What has to be done",
-        expTitle: "Main experiments",
-        exp1: "Lock the setup and the numbers for π0.5 and CRAFT, so every figure in the paper points back to a run.",
-        exp2: "Finish the Atomic VLA main experiments and the ablations on the role split and grounding.",
-        exp3: "Pull out the rollouts and the failed samples from the main experiments.",
-        exp4: "Write one log line a day: what changed, where the curves went, and which run to open first tomorrow morning.",
-        fitTitle: "Training",
-        fit1: "Six days a week, about two hours a session. Monday to Saturday: run in the morning, lift or do conditioning at night. Sunday off.",
-        fit2: "Sleep at least 7.5 hours. Carbs and protein have to cover a morning of experiments and an evening session.",
-        fit3: "If focus is gone for two days in a row, take an extra rest day.",
-        dayTitle: "How a day goes",
-        when1: "Morning",
-        do1: "Run",
-        detail1: "Run before looking at a screen. Then breakfast.",
-        when2: "Late morning",
-        do2: "Read the experiments",
-        detail2: "Overnight jobs, training curves, and the failed samples. Nothing else goes in this block.",
-        when3: "Afternoon",
-        do3: "Discuss the results",
-        detail3: "Put the numbers and the rollouts on the table. Decide which ablations are still missing, and what to open first tomorrow.",
-        when4: "Evening",
-        do4: "Train",
-        detail4: "Lifting or conditioning. Eat, shower, write down tomorrow's first experiment, then sleep.",
-        sunday:
-          "Sunday is a rest day. Two hours in the morning to look back over the week's runs, and the rest of the day stays empty.",
-        footer: "Siyu Tian · Tongji University · Shanghai",
-        email: "Email"
-      };
-
-      const originals = new Map();
-
-      function field(el, value) {
-        if (el.tagName === "META") {
-          el.setAttribute("content", value);
-        } else if (el.tagName === "TITLE") {
-          el.textContent = value;
-        } else {
-          el.innerHTML = value;
-        }
-      }
-
-      function applyLang(lang) {
-        const toEn = lang === "en";
-        document.documentElement.lang = toEn ? "en" : "zh-CN";
-        document.querySelectorAll("[data-i18n]").forEach((el) => {
-          const key = el.getAttribute("data-i18n");
-          const value = toEn ? EN[key] : originals.get(key);
-          if (value !== undefined) field(el, value);
-        });
-        const btn = document.getElementById("lang-toggle");
-        btn.textContent = toEn ? "中文" : "EN";
-        btn.setAttribute("aria-label", toEn ? "切换到中文" : "Switch to English");
-        document.querySelectorAll('a[href^="http"]').forEach((link) => {
-          link.setAttribute("target", "_blank");
-          link.setAttribute("rel", "noopener noreferrer");
-        });
-        const sections = document.getElementById("section-nav");
-        if (sections) sections.setAttribute("aria-label", toEn ? "Contents" : "目录");
-        const contact = document.getElementById("contact-nav");
-        if (contact) contact.setAttribute("aria-label", toEn ? "Contact" : "联系");
-      }
-
-      document.addEventListener("DOMContentLoaded", function () {
-        document.querySelectorAll("[data-i18n]").forEach((el) => {
-          const key = el.getAttribute("data-i18n");
-          originals.set(key, el.tagName === "META" ? el.getAttribute("content") : el.innerHTML);
-        });
-
-        document.querySelectorAll('a[href^="http"]').forEach((link) => {
-          link.setAttribute("target", "_blank");
-          link.setAttribute("rel", "noopener noreferrer");
-        });
-
-        const saved = localStorage.getItem("blog-lang");
-        let current = saved === "en" ? "en" : "zh";
-        applyLang(current);
-
-        document.getElementById("lang-toggle").addEventListener("click", function () {
-          current = current === "en" ? "zh" : "en";
-          localStorage.setItem("blog-lang", current);
-          localStorage.setItem("lang", current);
-          applyLang(current);
-        });
-      });
-    </script>
+    <main class="container">
+      <p>hi, i'm siyu.</p>
+      <p>
+        i'm an undergrad in computer science at tongji, working on embodied intelligence.
+        these days i'm interning at <a href="https://www.galbot.com/">galbot</a>.
+        next year i'll start a phd at sai, jointly with peking university, advised by
+        <a href="https://hughw19.github.io/">he wang</a> and
+        <a href="https://kam1107.github.io/">yuanbo xiangli</a>.
+      </p>
+      <p>
+        right now i'm working on atomic vla. a manipulation is split into atoms you can
+        recombine — pick, place, push, press — and the question is whether a policy can
+        follow a combination it has not seen written that way. action, object, and skill
+        are separate queries. i'm comparing it with pi0.5 and craft, and with ablations
+        on how those roles are split.
+      </p>
+      <p>
+        before this i finished
+        <a href="https://arxiv.org/abs/2608.07619">gwm-vla</a>,
+        a geometry-aware latent world model for vision-language-action learning.
+        it's under review at iclr.
+      </p>
+      <p>
+        december is the month for the main experiments: the baselines, the ablations,
+        and a slow look at the rollouts that failed.
+      </p>
+      <p>
+        a day, lately, goes like this. i run in the morning, read experiments before lunch,
+        talk through the results in the afternoon, and lift at night. sundays i don't train.
+      </p>
+      <p>
+        a more formal page is <a href="../index.html">here</a>.
+        if you work on this, <a href="mailto:2350752@tongji.edu.cn">write to me</a>.
+      </p>
+    </main>
   </body>
 </html>
