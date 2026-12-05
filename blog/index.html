@@ -9,13 +9,98 @@
       content="Siyu Tian is an undergrad at Tongji working on Atomic VLA. GWM-VLA is under review at ICLR."
     />
     <meta name="author" content="Siyu Tian" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;1,400;1,500&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./blog.css" />
+    <style>
+      :root {
+        --ink: #18181b;
+        --muted: #52525b;
+        --line: #e4e4e7;
+        --link: #3f3f46;
+        --paper: #ffffff;
+      }
+
+      * { box-sizing: border-box; }
+
+      html { scrollbar-gutter: stable; }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Songti SC", "Source Han Serif SC", "Noto Serif CJK SC", serif;
+        font-size: 19px;
+        line-height: 1.55;
+      }
+
+      a {
+        color: var(--link);
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.16em;
+        text-decoration-color: #a1a1aa;
+      }
+
+      a:hover { color: #000; text-decoration-color: #000; }
+
+      .nav {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem;
+        width: min(640px, calc(100% - 2.5rem));
+        margin: 0 auto;
+        padding: 2.2rem 0 0.2rem;
+      }
+
+      .name {
+        color: var(--ink);
+        text-decoration: none;
+        font-size: 1.15rem;
+      }
+
+      .nav nav { display: flex; gap: 1.15rem; }
+
+      .nav nav a {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 1rem;
+      }
+
+      .nav nav a:hover { color: var(--ink); }
+
+      .rule {
+        width: min(180px, 36%);
+        height: 1px;
+        margin: 0.85rem auto 0;
+        background: var(--line);
+      }
+
+      main {
+        width: min(640px, calc(100% - 2.5rem));
+        margin: 0 auto;
+        padding: 1.6rem 0 4.5rem;
+      }
+
+      p { margin: 0 0 1.05em; }
+
+      @media (max-width: 640px) {
+        body { font-size: 17px; }
+        .nav { padding-top: 1.3rem; }
+        .nav nav { gap: 0.85rem; }
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --ink: #e6e6e6;
+          --muted: #c8c8c8;
+          --line: #3b3d3e;
+          --link: #d4d4d8;
+          --paper: #121212;
+        }
+        a { text-decoration-color: #71717a; }
+        a:hover { color: #fff; text-decoration-color: #fff; }
+        .name:hover { color: #fff; }
+      }
+    </style>
   </head>
   <body>
     <header class="nav">
@@ -28,7 +113,7 @@
     </header>
     <div class="rule"></div>
 
-    <main class="container">
+    <main>
       <p>hi, i'm siyu.</p>
       <p>
         i'm an undergrad in computer science at tongji, working on embodied intelligence.
